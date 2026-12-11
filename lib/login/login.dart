@@ -52,7 +52,7 @@ class _LoginScreenState extends State<LoginScreen> {
 
       final identifier = _emailController.text.trim();
       final isEmail = identifier.contains('@');
-      Navigator.pushReplacement(
+      Navigator.pushAndRemoveUntil(
         context,
         MaterialPageRoute(
           builder: (_) => MainShell(
@@ -60,6 +60,7 @@ class _LoginScreenState extends State<LoginScreen> {
             userPhone: isEmail ? '+91 98201 44120' : identifier,
           ),
         ),
+        (route) => false,
       );
     }
   }

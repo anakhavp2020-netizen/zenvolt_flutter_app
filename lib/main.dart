@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:zenvolt_flutter_app/login/login.dart';
+import 'package:zenvolt_flutter_app/screens/splash_screen.dart';
 
 void main() {
   runApp(const ZenVoltApp());
@@ -24,7 +24,7 @@ class ZenVoltApp extends StatelessWidget {
         ),
       ),
 
-      home: const LoginScreen(),
+      home: const ZenVoltSplashScreen(),
     );
   }
 }
